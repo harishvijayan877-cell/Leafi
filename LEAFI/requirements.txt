@@ -1,0 +1,9 @@
+openai>=1.0.0
+pyttsx3
+python-dotenv
+keyboard
+pyautogui
+psutil
+requests
+customtkinter
+Pillow
